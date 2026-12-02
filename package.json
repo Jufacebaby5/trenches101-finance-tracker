@@ -1,0 +1,25 @@
+{
+  "name": "trenches101-finance-tracker",
+  "version": "1.0.0",
+  "description": "Trenches 101 is a financial tracking web application designed for independent sports trainers and coaches. The goal is to help trainers track income from training sessions, record business expenses, and calculate their overall earnings.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jufacebaby5/trenches101-finance-tracker.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Jufacebaby5/trenches101-finance-tracker/issues"
+  },
+  "homepage": "https://github.com/Jufacebaby5/trenches101-finance-tracker#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
